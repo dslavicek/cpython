@@ -73,6 +73,7 @@ class TestCopy(unittest.TestCase):
             def __reduce__(self):
                 c.append(1)
                 return ""
+            __reduce_ex__ = None
         c = []
         x = C()
         y = copy.copy(x)
@@ -342,6 +343,7 @@ class TestCopy(unittest.TestCase):
             def __reduce__(self):
                 c.append(1)
                 return ""
+            __reduce_ex__ = None
         c = []
         x = C()
         y = copy.deepcopy(x)
